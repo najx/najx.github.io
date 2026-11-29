@@ -323,7 +323,67 @@
       "title": "Reports of AI-generated child sexual abuse material have surged more than 8,400 percent in two years",
       "slug": "2026-w47",
       "date": "2026-11-22"
+    },
+    {
+      "url": "https://theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
+      "also_urls": [
+        "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair",
+        "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back",
+        "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia",
+        "https://the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks",
+        "https://theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+        "https://theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+        "https://theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
+        "https://theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
+        "https://theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
+        "https://wired.com/story/jensen-huang-is-back-as-nvidia-ceo",
+        "https://wired.com/story/jensen-huang-nvidia-us-national-security-risks",
+        "https://wired.com/story/jensens-back-stocks-up-what-the-hell-sure"
+      ],
+      "title": "Jensen Huang says he’s willing to return as Nvidia CEO",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://wired.com/story/states-sue-spacex-over-grok-deepfakes",
+      "also_urls": [
+        "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn",
+        "https://theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
+      ],
+      "title": "States Sue SpaceX Over Grok Deepfakes",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks",
+      "also_urls": [],
+      "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://theverge.com/entertainment/1041362/tidal-ai-music-ban",
+      "also_urls": [
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9"
+      ],
+      "title": "Tidal will start banning AI-generated music next month",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai",
+      "also_urls": [],
+      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "also_urls": [],
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "slug": "2026-w48",
+      "date": "2026-11-29"
     }
   ],
-  "last_report": "2026-11-22"
+  "last_report": "2026-11-29"
 }
