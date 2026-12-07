@@ -383,7 +383,51 @@
       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
       "slug": "2026-w48",
       "date": "2026-11-29"
+    },
+    {
+      "url": "https://theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "also_urls": [],
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries",
+      "also_urls": [],
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://wired.com/story/new-human-rights-complaint-targets-openais-emissions",
+      "also_urls": [
+        "https://theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      ],
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+      "also_urls": [],
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china",
+      "also_urls": [],
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
+      "also_urls": [],
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "slug": "2026-w49",
+      "date": "2026-12-06"
     }
   ],
-  "last_report": "2026-11-29"
+  "last_report": "2026-12-06"
 }
