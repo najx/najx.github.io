@@ -469,7 +469,49 @@
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "slug": "2026-w50",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "also_urls": [],
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "also_urls": [],
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "also_urls": [],
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+      "also_urls": [],
+      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
+      "also_urls": [],
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+      "also_urls": [],
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "slug": "2026-w51",
+      "date": "2026-12-20"
     }
   ],
-  "last_report": "2026-12-13"
+  "last_report": "2026-12-20"
 }
