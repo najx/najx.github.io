@@ -511,7 +511,51 @@
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "slug": "2026-w51",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "also_urls": [],
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "also_urls": [],
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "also_urls": [],
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "also_urls": [],
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "also_urls": [
+        "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct"
+      ],
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds",
+      "also_urls": [],
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "slug": "2026-w52",
+      "date": "2026-12-27"
     }
   ],
-  "last_report": "2026-12-20"
+  "last_report": "2026-12-27"
 }
