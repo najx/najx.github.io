@@ -1,5 +1,5 @@
 ---
-title: "How AI Weekly Turns a Week of Headlines Into One Report"
+title: "How Does /ai-news Work?"
 date: 2026-12-27 00:00:00 +01:00
 permalink: /how-ai-weekly-works/
 tags: [AI 🤖]
