@@ -1,13 +1,11 @@
-/* Only loaded by /how-ai-weekly-works/. Klise toggles data-theme on body. */
-body {
-  --aw-paper: #fcfaf4;
+/* Klise styles the article and captions. Keep the diagram palette inside the plates. */
+.aw .aw-plate {
   --aw-panel: #f6f3e9;
   --aw-card: #fffef9;
   --aw-ink: #262b30;
   --aw-soft: #535b60;
   --aw-line: #c6c7be;
   --aw-rule: #798084;
-  --aw-link: #9b332b;
   --aw-code: #1855a5;
   --aw-model: #6240a2;
   --aw-file: #17664d;
@@ -16,92 +14,25 @@ body {
   --aw-mark: #f0d9a5;
   --aw-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --aw-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  background-color: var(--aw-paper);
 }
-body[data-theme="dark"] {
-  --aw-paper: #15181c;
+body[data-theme="dark"] .aw .aw-plate {
   --aw-panel: #1e2227;
   --aw-card: #252a30;
   --aw-ink: #f2eee4;
   --aw-soft: #c0c6c9;
   --aw-line: #49535a;
   --aw-rule: #90999e;
-  --aw-link: #ffaaa0;
   --aw-code: #96c3ff;
   --aw-model: #cdb2ff;
   --aw-file: #81dcb8;
   --aw-human: #ffc275;
   --aw-tint: #203b34;
   --aw-mark: #775524;
-  background-color: var(--aw-paper);
 }
-body .wrapper.post { max-width: 704px; }
-body .post .header { margin: 4.6em 0 1.45em; }
-body .post .header-title {
-  font: 700 clamp(29px, 4.4vw, 42px)/1.13 var(--aw-mono);
-  letter-spacing: -.052em;
-  text-wrap: balance;
-  color: var(--aw-ink);
-  margin: 12px 0 22px;
-}
-body .post .post-meta { color: var(--aw-soft); }
-body .post .ai-assisted-banner {
-  margin: 0 0 14px;
-  color: var(--aw-soft);
-  background: none;
-  border: 0;
-  border-top: 1px solid var(--aw-line);
-  border-radius: 0;
-  padding: 10px 0 0;
-  font: 400 13px/1.5 var(--aw-mono);
-  text-align: left;
-}
-body .post [itemprop="articleBody"] {
-  font: 400 15px/1.8 var(--aw-mono);
-  color: var(--aw-ink);
-  overflow-wrap: break-word;
-}
-body .post [itemprop="articleBody"] > p { padding: .67em 0; }
-body .post [itemprop="articleBody"] > p:first-of-type { font-size: 1.12em; line-height: 1.64; }
-body .post [itemprop="articleBody"] h2 {
-  font: 700 clamp(24px, 3.8vw, 30px)/1.22 var(--aw-mono);
-  color: var(--aw-ink);
-  letter-spacing: -.045em;
-  margin: 1.65em 0 .45em;
-  text-wrap: balance;
-}
-body .post [itemprop="articleBody"] a:not(.anchor-head) {
-  color: var(--aw-link);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-decoration-color: color-mix(in srgb, var(--aw-link) 48%, transparent);
-  text-underline-offset: .2em;
-}
-body .post [itemprop="articleBody"] a:not(.anchor-head):hover { text-decoration-thickness: 2px; }
-body .post [itemprop="articleBody"] code {
-  font: inherit;
-  white-space: normal;
-  overflow-wrap: anywhere;
-  background: var(--aw-panel);
-}
-body .post [itemprop="articleBody"] li { margin-bottom: .85em; }
-body .post [itemprop="articleBody"] strong { color: var(--aw-ink); }
-.aw-math {
-  border-block: 1px solid var(--aw-line);
-  margin: 1.2em 0;
-  font-size: 14px;
-}
-.aw-math summary { cursor: pointer; padding: 14px 0; color: var(--aw-code); font-weight: 700; }
-.aw-math p { margin: 0 0 18px; }
-.aw-math summary:focus-visible { outline: 2px solid var(--aw-code); outline-offset: 3px; }
 
 /* Shared figure furniture. Role shapes repeat wherever the speaker appears. */
 .page-content figure.aw {
   margin: 36px 0;
-  color: var(--aw-ink);
-  font: 400 16px/1.4 var(--aw-sans);
-  overflow-wrap: normal;
-  font-variant-numeric: tabular-nums;
 }
 .aw *, .aw *::before, .aw *::after { box-sizing: border-box; }
 .aw .aw-sr {
@@ -114,15 +45,15 @@ body .post [itemprop="articleBody"] strong { color: var(--aw-ink); }
 }
 .aw-cover img { width: 100%; height: auto; }
 .page-content figure.aw figcaption {
-  color: var(--aw-soft);
-  text-align: left;
-  margin: 13px auto 0;
-  max-width: 704px;
-  font: 400 14px/1.55 var(--aw-mono);
-  letter-spacing: -.02em;
+  max-width: 660px;
+  margin-inline: auto;
 }
 .aw figcaption span { font-weight: 700; text-transform: uppercase; margin-right: 5px; }
 .aw .aw-plate {
+  color: var(--aw-ink);
+  font: 400 16px/1.4 var(--aw-sans);
+  overflow-wrap: normal;
+  font-variant-numeric: tabular-nums;
   padding: 27px 34px 32px;
   background: var(--aw-panel);
   border-block: 2px solid var(--aw-ink);
@@ -362,9 +293,6 @@ body .post [itemprop="articleBody"] strong { color: var(--aw-ink); }
   .page-content figure.aw-sequence { margin-inline:-72px; }
 }
 @media (max-width: 768px) {
-  body .post .header { margin-top:4.3em; }
-  body .post [itemprop="articleBody"] { font-size:15px; line-height:1.72; }
-  body .post [itemprop="articleBody"] > p:first-of-type { font-size:1.04em; }
   .page-content figure.aw { margin-block:27px; }
   .aw .aw-plate { padding:22px 18px 24px; }
   .aw .aw-top { font-size:12px; letter-spacing:.04em; }
