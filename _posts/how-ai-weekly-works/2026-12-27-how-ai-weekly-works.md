@@ -33,7 +33,11 @@ Every morning, a job reads the RSS and Atom feeds on a list I maintain. It remov
 
 ## Pick the stories and write the draft
 
-On Sunday, the system looks across those stories and picks a handful to cover in more depth. It looks for stories with consequences beyond the AI industry, considers how widely they were covered, and makes room for different topics.
+Jev, an AI model, looks at each story’s headline, source and any summary in the feed. It helps answer two questions. Who could this affect outside the AI industry? How much background knowledge would a reader need to follow it?
+
+The feed uses Jev’s assessments to filter out likely promotions, routine notices and off-topic items. It also screens for instructions hidden in the text that try to influence the selection.
+
+On Sunday, the system weighs those assessments alongside how widely and how recently each story was covered. It picks a handful of stories across different topics for the main sections.
 
 <img src="{{ '/assets/img/how-ai-weekly-works/from-feeds-to-edition.webp' | relative_url }}" alt="A stack of clippings narrows to a few stories for one weekly edition." width="1440" height="960" style="width:100%;height:auto" loading="lazy">
 
