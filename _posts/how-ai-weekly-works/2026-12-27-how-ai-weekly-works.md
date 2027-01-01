@@ -1,5 +1,5 @@
 ---
-title: "How Does /ai-news Work?"
+title: "How does the ai-news feed work?"
 date: 2026-12-27 00:00:00 +01:00
 permalink: /how-ai-weekly-works/
 tags: [AI 🤖]
@@ -10,7 +10,7 @@ image: /assets/img/how-ai-weekly-works/editorial-desk.webp
 lang: en
 published: true
 comments: false
-ai_assisted: true
+ai_assisted: false
 ---
 
 [AI Weekly](/ai-news/) is my weekly roundup of AI news for readers who want to know what happened and why it matters. Here’s how an edition comes together.
