@@ -1,4 +1,9 @@
 <footer class="footer">
+  {%- if page.url == '/ai-news/' -%}
+    <nav class="footer-links" aria-label="AI Weekly">
+      <a class="footer_item" href="{{ '/how-ai-weekly-works/' | relative_url }}">how stories are selected?</a>
+    </nav>
+  {%- endif -%}
   {%- assign footer_menus = site.data.menus.footer -%}
   {%- if footer_menus -%}
     <div class="footer-links">
