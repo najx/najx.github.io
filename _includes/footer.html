@@ -39,7 +39,16 @@
   <small class="footer_copyright">
     © najx.dev
     <br>
-    <img src="/assets/img/na.png" alt="najx logo" class="footer_logo" />
+    {% assign views_key = "blog-703083b0" %}
+    {% unless jekyll.environment == "production" %}
+      {% assign views_key = "preview-703083b0" %}
+    {% endunless %}
+    <img
+      src="https://hits.sh/najx.dev/{{ views_key }}.svg?label=views&amp;color=97ca00"
+      alt="views"
+      height="20"
+      referrerpolicy="no-referrer"
+    >
   </small>
 </footer>
 <script src="/assets/js/main.js" defer="defer"></script>
