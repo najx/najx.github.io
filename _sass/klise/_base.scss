@@ -59,39 +59,6 @@ body {
   box-sizing: border-box;
 }
 
-// A fixed canvas keeps the curved edges visible on long posts.
-body:not([data-theme="dark"]) {
-  isolation: isolate;
-  background-color: #edf0f4;
-  --canvas-inset: 6px;
-  --canvas-radius: 28px;
-
-  &::before {
-    content: "";
-    position: fixed;
-    inset: var(--canvas-inset);
-    z-index: -1;
-    pointer-events: none;
-    border-radius: var(--canvas-radius);
-    background:
-      radial-gradient(ellipse 76% 84% at 4% 7%, #9dccff, transparent 92%),
-      radial-gradient(ellipse 72% 82% at 98% 93%, #ffaecb, transparent 94%),
-      radial-gradient(ellipse 62% 58% at 82% 2%, #cbb6ff, transparent 94%),
-      #fff;
-  }
-
-  @include media-query($on-mobile) {
-    --canvas-inset: 3px;
-    --canvas-radius: 18px;
-
-    .menu {
-      inset: var(--canvas-inset) var(--canvas-inset) auto;
-      border-radius: var(--canvas-radius) var(--canvas-radius) 0 0;
-      background-color: rgba(249, 251, 255, .97);
-    }
-  }
-}
-
 // Set `margin-bottom` to maintain vertical rhythm
 h1,
 h2,
