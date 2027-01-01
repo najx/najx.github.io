@@ -15,7 +15,7 @@ ai_assisted: false
 
 <link rel="stylesheet" href="{{ '/assets/css/how-ai-weekly-works.css' | relative_url }}">
 
-[AI Weekly](/ai-news/) is my weekly roundup of AI news for readers who want to know what happened and why it matters. I use AI throughout the editorial process. Jev helps select the stories, Claude writes the draft, and both help check it against the sources. I review each edition before publishing.
+[AI Weekly](/ai-news/) is my weekly roundup of AI news for readers who want to know what happened and why it matters. I use AI throughout the editorial process. [TypeSafe’s Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) helps select the stories, Claude writes the draft, and both help check it against the sources. I review each edition before publishing.
 
 <img src="{{ page.image | relative_url }}" alt="Newspaper clippings, marked-up notes and a finished edition on an editor’s desk." width="1536" height="1024" style="width:100%;height:auto">
 
