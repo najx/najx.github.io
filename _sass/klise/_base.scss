@@ -74,9 +74,9 @@ body:not([data-theme="dark"]) {
     pointer-events: none;
     border-radius: var(--canvas-radius);
     background:
-      radial-gradient(ellipse 68% 76% at 4% 7%, #edf5ff, transparent 86%),
-      radial-gradient(ellipse 60% 72% at 98% 93%, #fff0f3, transparent 88%),
-      radial-gradient(ellipse 54% 45% at 82% 2%, #f7f4ff, transparent 90%),
+      radial-gradient(ellipse 68% 76% at 4% 7%, #dfedff, transparent 86%),
+      radial-gradient(ellipse 60% 72% at 98% 93%, #ffe3ea, transparent 88%),
+      radial-gradient(ellipse 54% 45% at 82% 2%, #efeaff, transparent 90%),
       #fff;
   }
 
