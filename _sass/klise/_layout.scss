@@ -231,21 +231,6 @@
   }
 }
 
-.weekly-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px 20px;
-  margin-bottom: 10px;
-  font-size: $medium-font-size;
-
-  a {
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-}
-
 .weekly-period {
   font-size: $small-font-size;
   opacity: .85;
