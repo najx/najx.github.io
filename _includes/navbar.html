@@ -76,6 +76,18 @@
           <a class="menu-link {% if url == '/' %}active{% endif %}" href="/">home</a>
           <a class="menu-link {% if url == '/about/' %}active{% endif %}" href="/about">about</a>
         {%- endif -%}
+        {% assign views_key = "najx-dev-blog-703083b0" %}
+        {% unless jekyll.environment == "production" %}
+          {% assign views_key = views_key | append: "-preview" %}
+        {% endunless %}
+        <span class="menu-link">
+          <img
+            src="https://komarev.com/ghpvc/?username={{ views_key }}&amp;label=views&amp;color=yellowgreen&amp;style=flat"
+            alt="views"
+            height="20"
+            referrerpolicy="no-referrer"
+          >
+        </span>
         <a class="menu-link rss" href="/feed.xml">
           <svg
             xmlns="http://www.w3.org/2000/svg"
