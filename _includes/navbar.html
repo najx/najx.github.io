@@ -76,13 +76,13 @@
           <a class="menu-link {% if url == '/' %}active{% endif %}" href="/">home</a>
           <a class="menu-link {% if url == '/about/' %}active{% endif %}" href="/about">about</a>
         {%- endif -%}
-        {% assign views_key = "najx-dev-blog-703083b0" %}
+        {% assign views_key = "blog-703083b0" %}
         {% unless jekyll.environment == "production" %}
-          {% assign views_key = views_key | append: "-preview" %}
+          {% assign views_key = "preview-703083b0" %}
         {% endunless %}
         <span class="menu-link">
           <img
-            src="https://komarev.com/ghpvc/?username={{ views_key }}&amp;label=views&amp;color=yellowgreen&amp;style=flat"
+            src="https://hits.sh/najx.dev/{{ views_key }}.svg?label=views&amp;color=97ca00"
             alt="views"
             height="20"
             referrerpolicy="no-referrer"
