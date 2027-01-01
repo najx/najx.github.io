@@ -172,6 +172,12 @@
 }
 
 // List of posts
+.home-post,
+.home-year {
+  justify-content: center;
+  text-align: center;
+}
+
 .post-item {
   display: flex;
   padding-top: 5px;
