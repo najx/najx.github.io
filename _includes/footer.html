@@ -38,12 +38,8 @@
   </div>
   <small class="footer_copyright">
     © najx.dev
-    {% assign views_key = "blog-703083b0" %}
-    {% unless jekyll.environment == "production" %}
-      {% assign views_key = "preview-703083b0" %}
-    {% endunless %}
     <span style="display: block; margin-top: 6px">
-      Blog views
+      {% include views.html %}
       <svg width="0" height="0" aria-hidden="true" style="position: absolute">
         <filter id="views-ink" color-interpolation-filters="sRGB">
           <!-- Use the white digits as opacity and discard the black background. -->
@@ -54,13 +50,6 @@
             1.35 0 0 0 0" />
         </filter>
       </svg>
-      <img
-        src="https://hits.sh/najx.dev/{{ views_key }}.svg?label=%20&amp;color=000000&amp;labelColor=000000&amp;style=flat-square"
-        alt="—"
-        height="20"
-        style="filter: url(#views-ink); vertical-align: middle; margin-left: -5px"
-        referrerpolicy="no-referrer"
-      >
     </span>
   </small>
 </footer>
