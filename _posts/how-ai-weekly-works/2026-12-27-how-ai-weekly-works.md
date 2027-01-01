@@ -17,7 +17,7 @@ ai_assisted: false
 
 [AI Weekly](/ai-news/) is my weekly roundup of AI news for readers who want to know what happened and why it matters. I use AI throughout the editorial process. [TypeSafe’s Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) helps select the stories, Claude writes the draft, and both help check it against the sources. I review each edition before publishing.
 
-<img src="{{ page.image | relative_url }}" alt="Newspaper clippings, marked-up notes and a finished edition on an editor’s desk." width="1536" height="1024" style="width:100%;height:auto">
+<img src="{{ page.image | relative_url }}" alt="An open laptop, a pencil and newspaper clippings on an editor’s desk." width="1536" height="1024" style="width:100%;height:auto">
 
 ## Collect the news
 
@@ -37,7 +37,7 @@ Jev looks at headlines and feed summaries to help filter out promotions and off-
 
 On Sunday, the system combines those assessments with how widely and recently each story was covered to pick a handful of stories across different topics.
 
-<img src="{{ '/assets/img/how-ai-weekly-works/from-feeds-to-edition.webp' | relative_url }}" alt="A stack of clippings narrows to a few stories for one weekly edition." width="1440" height="960" style="width:100%;height:auto" loading="lazy">
+<img src="{{ '/assets/img/how-ai-weekly-works/from-feeds-to-edition.webp' | relative_url }}" alt="A hand selects a story about a microchip from a pile of news clippings." width="1536" height="1024" style="width:100%;height:auto" loading="lazy">
 
 Claude drafts the edition from the source articles it can read. The main stories explain what happened and why it matters. A shorter roundup gives readers a few more stories to follow.
 
@@ -45,7 +45,7 @@ Claude drafts the edition from the source articles it can read. The main stories
 
 Jev checks factual claims against the sources. Claude Haiku takes a second look at some of the claims Jev flags.
 
-<img src="{{ '/assets/img/how-ai-weekly-works/claim-and-source.webp' | relative_url }}" alt="A magnifying glass highlights the source passage behind a claim in the draft." width="1440" height="960" style="width:100%;height:auto" loading="lazy">
+<img src="{{ '/assets/img/how-ai-weekly-works/claim-and-source.webp' | relative_url }}" alt="A magnifying glass enlarges an underlined passage beside a matching line in another article." width="1536" height="1024" style="width:100%;height:auto" loading="lazy">
 
 The draft arrives in a GitHub pull request. I read it, go back to the sources where needed, and edit it before merging.
 
