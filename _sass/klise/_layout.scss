@@ -231,6 +231,42 @@
   }
 }
 
+.weekly-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 40px;
+  font-size: $medium-font-size;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  + .year-header {
+    margin-top: 24px;
+  }
+}
+
+.weekly-period {
+  font-size: $small-font-size;
+  opacity: .85;
+}
+
+.weekly-report-root {
+  gap: 6px 16px;
+
+  @include media-query($on-mobile) {
+    flex-direction: column;
+
+    .post-item-tags {
+      margin-left: 0;
+      justify-content: space-between;
+    }
+  }
+}
+
 // /ai-news page: the weekly report is the parent of its linked story sections.
 .weekly-report {
   display: block;
