@@ -16,6 +16,11 @@ comments: false
   the headlines are anchors into the report itself, and the report's Sources
   block is where the outlets get their links.
 {%- endcomment -%}
+<nav class="weekly-links" aria-label="AI Weekly">
+  <a href="{{ '/feed/ai_news.xml' | relative_url }}">Subscribe via Atom</a>
+  <a href="{{ '/how-ai-weekly-works/' | relative_url }}">How stories are selected</a>
+</nav>
+
 {%- assign reports = site.ai_news | sort: "week" | reverse -%}
 {%- assign years = reports | group_by_exp: "report", "report.week | slice: 0, 4" -%}
 {%- for year in years -%}
@@ -24,16 +29,16 @@ comments: false
     <span class="number-of-posts">({{ year.size }})</span>
   </div>
   {%- for report in year.items -%}
-    {%- assign report_number = report.title | split: '#' | last | split: ':' | first | strip -%}
+    {%- assign report_number = report.title | split: ':' | first | split: '#' | last | strip -%}
 
     {%- if forloop.first and forloop.parentloop.first -%}
       <section class="weekly-report" aria-label="Latest AI Weekly report">
         <article class="post-item weekly-report-root">
           <h3 class="post-item-title">
-            <a href="{{ report.url }}">AI Weekly article <strong>#{{ report_number | escape }}</strong></a>
+            <a href="{{ report.url }}">AI Weekly <strong>#{{ report_number | escape }}</strong></a>
           </h3>
           <div class="post-item-tags">
-            <span class="post-tag">{{ report.period | escape }}</span>
+            <span class="weekly-period">{{ report.period | escape }}</span>
           </div>
         </article>
         <div class="weekly-report-children">
@@ -47,21 +52,14 @@ comments: false
         </div>
       </section>
     {%- else -%}
-      {%- if forloop.index == 2 -%}
-        <div class="year-header">
-          <h2>Earlier</h2>
-          <span class="number-of-posts">({{ site.ai_news.size | minus: 1 }})</span>
-        </div>
-      {%- endif -%}
-
       {%- if report.stories and report.stories.size > 0 -%}
         <details class="weekly-report-archive">
           <summary class="post-item weekly-report-root">
             <h3 class="post-item-title">
-              <a href="{{ report.url }}">AI Weekly <strong>#{{ report_number | escape }}</strong></a>
+              <a href="{{ report.url }}">{{ report.title | escape }}</a>
             </h3>
             <div class="post-item-tags">
-              <span class="post-tag">{{ report.period | escape }}</span>
+              <span class="weekly-period">{{ report.period | escape }}</span>
               <span class="weekly-report-toggle" aria-hidden="true"></span>
             </div>
           </summary>
@@ -79,10 +77,10 @@ comments: false
         {%- comment -%} A report without a stories list has nothing to unfold: plain row. {%- endcomment -%}
         <article class="post-item">
           <h3 class="post-item-title">
-            <a href="{{ report.url }}">AI Weekly <strong>#{{ report_number | escape }}</strong></a>
+            <a href="{{ report.url }}">{{ report.title | escape }}</a>
           </h3>
           <div class="post-item-tags">
-            <span class="post-tag">{{ report.period | escape }}</span>
+            <span class="weekly-period">{{ report.period | escape }}</span>
           </div>
         </article>
       {%- endif -%}
